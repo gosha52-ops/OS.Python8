@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5a77a192f1d77ca1d8d36c23db66bf6a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5a77a192f1d77ca1d8d36c23db66bf6a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5a77a192f1d77ca1d8d36c23db66bf6a = L.map(
+                "map_5a77a192f1d77ca1d8d36c23db66bf6a",
+                {
+                    center: [53.902284, 27.561831],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_08a76dde197c73d7713c46991bfdd6fb = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var marker_e2aadd3bd968d9c9affd376dbf005599 = L.marker(
+                [53.88401123576401, 27.56288065714989],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_fb45dd2988b2e9a0e4222f6a806eb60c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0cdf212f5c492aca9dd4430818196a89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f956d1f0e701b670b01acecfc5988c6a = $(`<div id="html_f956d1f0e701b670b01acecfc5988c6a" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_0cdf212f5c492aca9dd4430818196a89.setContent(html_f956d1f0e701b670b01acecfc5988c6a);
+            
+        
+
+        marker_e2aadd3bd968d9c9affd376dbf005599.bindPopup(popup_0cdf212f5c492aca9dd4430818196a89)
+        ;
+
+        
+    
+    
+            marker_e2aadd3bd968d9c9affd376dbf005599.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+            var marker_e35c59c0be514b1900382f50c7e39b92 = L.marker(
+                [53.88444553917043, 27.55184066494928],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_47b3ab678f147ab051a7ab676cf3ce72 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7aaf1f9f00d1ab10cab2023c027d352d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72005e2aa1f0d038e5af80a60eac6153 = $(`<div id="html_72005e2aa1f0d038e5af80a60eac6153" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_7aaf1f9f00d1ab10cab2023c027d352d.setContent(html_72005e2aa1f0d038e5af80a60eac6153);
+            
+        
+
+        marker_e35c59c0be514b1900382f50c7e39b92.bindPopup(popup_7aaf1f9f00d1ab10cab2023c027d352d)
+        ;
+
+        
+    
+    
+            marker_e35c59c0be514b1900382f50c7e39b92.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+            var marker_8044024e5b180ef363e9ccf96769c38b = L.marker(
+                [53.918679235086316, 27.603542106330362],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_31338c2f58da66e666fa789d40ab2378 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f273a3993fd5ad13b5df7e807b36a4df = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b2e718a54488e65fd8f204a8ecee9fb = $(`<div id="html_2b2e718a54488e65fd8f204a8ecee9fb" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_f273a3993fd5ad13b5df7e807b36a4df.setContent(html_2b2e718a54488e65fd8f204a8ecee9fb);
+            
+        
+
+        marker_8044024e5b180ef363e9ccf96769c38b.bindPopup(popup_f273a3993fd5ad13b5df7e807b36a4df)
+        ;
+
+        
+    
+    
+            marker_8044024e5b180ef363e9ccf96769c38b.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+            var marker_6d44f15ab3e41778908f61d837ec15f3 = L.marker(
+                [53.926667400679264, 27.511104732620993],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_289a5474bc4213173ed645939cb4b068 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bf01cb097defe694960d8b0fcd5347c5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1f8c8490e25bdcf7796c08f0e4abe6d7 = $(`<div id="html_1f8c8490e25bdcf7796c08f0e4abe6d7" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_bf01cb097defe694960d8b0fcd5347c5.setContent(html_1f8c8490e25bdcf7796c08f0e4abe6d7);
+            
+        
+
+        marker_6d44f15ab3e41778908f61d837ec15f3.bindPopup(popup_bf01cb097defe694960d8b0fcd5347c5)
+        ;
+
+        
+    
+    
+            marker_6d44f15ab3e41778908f61d837ec15f3.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+            var marker_3d97fd51a825c223355da1dc456d1d39 = L.marker(
+                [53.935510718491685, 27.477333943288897],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_053c963a5db46f975398ae777376484d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_520322614d74586c5a3507954c6dd867 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a4224dafad2d32e05d898c798f03dc8 = $(`<div id="html_0a4224dafad2d32e05d898c798f03dc8" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_520322614d74586c5a3507954c6dd867.setContent(html_0a4224dafad2d32e05d898c798f03dc8);
+            
+        
+
+        marker_3d97fd51a825c223355da1dc456d1d39.bindPopup(popup_520322614d74586c5a3507954c6dd867)
+        ;
+
+        
+    
+    
+            marker_3d97fd51a825c223355da1dc456d1d39.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+            var marker_d30dd3d9650050c665b853f51cec4f9d = L.marker(
+                [53.93837277353842, 27.478256790707405],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_16a8acd2cf930d08dfe2f695f0006c54 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c30e5b787ddbbe368aa29226171d85b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1f823bdb9e757ca6372193fa1edbfc99 = $(`<div id="html_1f823bdb9e757ca6372193fa1edbfc99" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_4c30e5b787ddbbe368aa29226171d85b.setContent(html_1f823bdb9e757ca6372193fa1edbfc99);
+            
+        
+
+        marker_d30dd3d9650050c665b853f51cec4f9d.bindPopup(popup_4c30e5b787ddbbe368aa29226171d85b)
+        ;
+
+        
+    
+    
+            marker_d30dd3d9650050c665b853f51cec4f9d.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d30dd3d9650050c665b853f51cec4f9d.setIcon(icon_16a8acd2cf930d08dfe2f695f0006c54);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+                marker_d30dd3d9650050c665b853f51cec4f9d.setIcon(icon_16a8acd2cf930d08dfe2f695f0006c54);
+            
+    
+            var marker_c3e1baad29547e3439bdfce08cd16fee = L.marker(
+                [53.91637130289331, 27.458121096198774],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_a59a40bfc949b078c783e337f3b6227d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_828c08e2fd50904073b2ee428345d5d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f8b216da6f27d8994a660700b3e2195 = $(`<div id="html_8f8b216da6f27d8994a660700b3e2195" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_828c08e2fd50904073b2ee428345d5d5.setContent(html_8f8b216da6f27d8994a660700b3e2195);
+            
+        
+
+        marker_c3e1baad29547e3439bdfce08cd16fee.bindPopup(popup_828c08e2fd50904073b2ee428345d5d5)
+        ;
+
+        
+    
+    
+            marker_c3e1baad29547e3439bdfce08cd16fee.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c3e1baad29547e3439bdfce08cd16fee.setIcon(icon_a59a40bfc949b078c783e337f3b6227d);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+                marker_d30dd3d9650050c665b853f51cec4f9d.setIcon(icon_16a8acd2cf930d08dfe2f695f0006c54);
+            
+    
+                marker_c3e1baad29547e3439bdfce08cd16fee.setIcon(icon_a59a40bfc949b078c783e337f3b6227d);
+            
+    
+            var marker_8c30a59fdb085408308bbe3552f837f6 = L.marker(
+                [53.86009698632602, 27.478013325643744],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_92277ce1d674ebe7276a20c71a983548 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb1c00bf1b0a3aba93d19b2298ffe5ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9dc923b93c0b0573c1b885cfdcdba65 = $(`<div id="html_e9dc923b93c0b0573c1b885cfdcdba65" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_fb1c00bf1b0a3aba93d19b2298ffe5ba.setContent(html_e9dc923b93c0b0573c1b885cfdcdba65);
+            
+        
+
+        marker_8c30a59fdb085408308bbe3552f837f6.bindPopup(popup_fb1c00bf1b0a3aba93d19b2298ffe5ba)
+        ;
+
+        
+    
+    
+            marker_8c30a59fdb085408308bbe3552f837f6.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8c30a59fdb085408308bbe3552f837f6.setIcon(icon_92277ce1d674ebe7276a20c71a983548);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+                marker_d30dd3d9650050c665b853f51cec4f9d.setIcon(icon_16a8acd2cf930d08dfe2f695f0006c54);
+            
+    
+                marker_c3e1baad29547e3439bdfce08cd16fee.setIcon(icon_a59a40bfc949b078c783e337f3b6227d);
+            
+    
+                marker_8c30a59fdb085408308bbe3552f837f6.setIcon(icon_92277ce1d674ebe7276a20c71a983548);
+            
+    
+            var marker_e81b220eda22ecc2c1b62d03d3d0b97e = L.marker(
+                [53.93267129521828, 27.458229671704082],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_1b1e8caeb485185501056762f9a1f8c4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3606c90a882ead7b8f91c3d81bb0da9a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d688f28b2cb9d1d87ec0709c1ee5e6e6 = $(`<div id="html_d688f28b2cb9d1d87ec0709c1ee5e6e6" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_3606c90a882ead7b8f91c3d81bb0da9a.setContent(html_d688f28b2cb9d1d87ec0709c1ee5e6e6);
+            
+        
+
+        marker_e81b220eda22ecc2c1b62d03d3d0b97e.bindPopup(popup_3606c90a882ead7b8f91c3d81bb0da9a)
+        ;
+
+        
+    
+    
+            marker_e81b220eda22ecc2c1b62d03d3d0b97e.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e81b220eda22ecc2c1b62d03d3d0b97e.setIcon(icon_1b1e8caeb485185501056762f9a1f8c4);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+                marker_d30dd3d9650050c665b853f51cec4f9d.setIcon(icon_16a8acd2cf930d08dfe2f695f0006c54);
+            
+    
+                marker_c3e1baad29547e3439bdfce08cd16fee.setIcon(icon_a59a40bfc949b078c783e337f3b6227d);
+            
+    
+                marker_8c30a59fdb085408308bbe3552f837f6.setIcon(icon_92277ce1d674ebe7276a20c71a983548);
+            
+    
+                marker_e81b220eda22ecc2c1b62d03d3d0b97e.setIcon(icon_1b1e8caeb485185501056762f9a1f8c4);
+            
+    
+            var marker_1637736768ed1ef338f6dfd8345b40a9 = L.marker(
+                [53.8847280309017, 27.449657473114712],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_e2a3830c427cf73f26fa939b7acd0579 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f4054d267777e49e1bc6f03c78c1578a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_259f4873d0a55ba88a2eb2e1163faf0f = $(`<div id="html_259f4873d0a55ba88a2eb2e1163faf0f" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_f4054d267777e49e1bc6f03c78c1578a.setContent(html_259f4873d0a55ba88a2eb2e1163faf0f);
+            
+        
+
+        marker_1637736768ed1ef338f6dfd8345b40a9.bindPopup(popup_f4054d267777e49e1bc6f03c78c1578a)
+        ;
+
+        
+    
+    
+            marker_1637736768ed1ef338f6dfd8345b40a9.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1637736768ed1ef338f6dfd8345b40a9.setIcon(icon_e2a3830c427cf73f26fa939b7acd0579);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+                marker_d30dd3d9650050c665b853f51cec4f9d.setIcon(icon_16a8acd2cf930d08dfe2f695f0006c54);
+            
+    
+                marker_c3e1baad29547e3439bdfce08cd16fee.setIcon(icon_a59a40bfc949b078c783e337f3b6227d);
+            
+    
+                marker_8c30a59fdb085408308bbe3552f837f6.setIcon(icon_92277ce1d674ebe7276a20c71a983548);
+            
+    
+                marker_e81b220eda22ecc2c1b62d03d3d0b97e.setIcon(icon_1b1e8caeb485185501056762f9a1f8c4);
+            
+    
+                marker_1637736768ed1ef338f6dfd8345b40a9.setIcon(icon_e2a3830c427cf73f26fa939b7acd0579);
+            
+    
+            var marker_d99d88d82068dddc6ece76b7973c7a0b = L.marker(
+                [53.92711255204876, 27.683479633981474],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_e4ca2e96767b89344524e024104076f9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3582f36b47343a13d87bbf66fc227828 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_160e68d008d681344cf94e61c9c8b296 = $(`<div id="html_160e68d008d681344cf94e61c9c8b296" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_3582f36b47343a13d87bbf66fc227828.setContent(html_160e68d008d681344cf94e61c9c8b296);
+            
+        
+
+        marker_d99d88d82068dddc6ece76b7973c7a0b.bindPopup(popup_3582f36b47343a13d87bbf66fc227828)
+        ;
+
+        
+    
+    
+            marker_d99d88d82068dddc6ece76b7973c7a0b.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d99d88d82068dddc6ece76b7973c7a0b.setIcon(icon_e4ca2e96767b89344524e024104076f9);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+                marker_d30dd3d9650050c665b853f51cec4f9d.setIcon(icon_16a8acd2cf930d08dfe2f695f0006c54);
+            
+    
+                marker_c3e1baad29547e3439bdfce08cd16fee.setIcon(icon_a59a40bfc949b078c783e337f3b6227d);
+            
+    
+                marker_8c30a59fdb085408308bbe3552f837f6.setIcon(icon_92277ce1d674ebe7276a20c71a983548);
+            
+    
+                marker_e81b220eda22ecc2c1b62d03d3d0b97e.setIcon(icon_1b1e8caeb485185501056762f9a1f8c4);
+            
+    
+                marker_1637736768ed1ef338f6dfd8345b40a9.setIcon(icon_e2a3830c427cf73f26fa939b7acd0579);
+            
+    
+                marker_d99d88d82068dddc6ece76b7973c7a0b.setIcon(icon_e4ca2e96767b89344524e024104076f9);
+            
+    
+            var marker_092bee1b2abb89bd3de34375f6e7b88c = L.marker(
+                [53.84310851478935, 27.474706717910067],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_109d99884ef6ed1c5946298004a0d33b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3017fdbd4a50a761d60fd37ff1a2e2f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_93b221c28e52f6f14f2b2cd3cd3cbb6d = $(`<div id="html_93b221c28e52f6f14f2b2cd3cd3cbb6d" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_3017fdbd4a50a761d60fd37ff1a2e2f3.setContent(html_93b221c28e52f6f14f2b2cd3cd3cbb6d);
+            
+        
+
+        marker_092bee1b2abb89bd3de34375f6e7b88c.bindPopup(popup_3017fdbd4a50a761d60fd37ff1a2e2f3)
+        ;
+
+        
+    
+    
+            marker_092bee1b2abb89bd3de34375f6e7b88c.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_092bee1b2abb89bd3de34375f6e7b88c.setIcon(icon_109d99884ef6ed1c5946298004a0d33b);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+                marker_d30dd3d9650050c665b853f51cec4f9d.setIcon(icon_16a8acd2cf930d08dfe2f695f0006c54);
+            
+    
+                marker_c3e1baad29547e3439bdfce08cd16fee.setIcon(icon_a59a40bfc949b078c783e337f3b6227d);
+            
+    
+                marker_8c30a59fdb085408308bbe3552f837f6.setIcon(icon_92277ce1d674ebe7276a20c71a983548);
+            
+    
+                marker_e81b220eda22ecc2c1b62d03d3d0b97e.setIcon(icon_1b1e8caeb485185501056762f9a1f8c4);
+            
+    
+                marker_1637736768ed1ef338f6dfd8345b40a9.setIcon(icon_e2a3830c427cf73f26fa939b7acd0579);
+            
+    
+                marker_d99d88d82068dddc6ece76b7973c7a0b.setIcon(icon_e4ca2e96767b89344524e024104076f9);
+            
+    
+                marker_092bee1b2abb89bd3de34375f6e7b88c.setIcon(icon_109d99884ef6ed1c5946298004a0d33b);
+            
+    
+            var marker_a2c7f4bbb6df0cb65c75eba222b13d2f = L.marker(
+                [53.94595782478248, 27.689155478158487],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_9f2afd904eaf369eeb7bf94c42d2a6fa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b5fb90105be47d5c4bc70878dbf6740d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7dbd293ab51b3ed4ad133e811f4c86d = $(`<div id="html_f7dbd293ab51b3ed4ad133e811f4c86d" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_b5fb90105be47d5c4bc70878dbf6740d.setContent(html_f7dbd293ab51b3ed4ad133e811f4c86d);
+            
+        
+
+        marker_a2c7f4bbb6df0cb65c75eba222b13d2f.bindPopup(popup_b5fb90105be47d5c4bc70878dbf6740d)
+        ;
+
+        
+    
+    
+            marker_a2c7f4bbb6df0cb65c75eba222b13d2f.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a2c7f4bbb6df0cb65c75eba222b13d2f.setIcon(icon_9f2afd904eaf369eeb7bf94c42d2a6fa);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+                marker_d30dd3d9650050c665b853f51cec4f9d.setIcon(icon_16a8acd2cf930d08dfe2f695f0006c54);
+            
+    
+                marker_c3e1baad29547e3439bdfce08cd16fee.setIcon(icon_a59a40bfc949b078c783e337f3b6227d);
+            
+    
+                marker_8c30a59fdb085408308bbe3552f837f6.setIcon(icon_92277ce1d674ebe7276a20c71a983548);
+            
+    
+                marker_e81b220eda22ecc2c1b62d03d3d0b97e.setIcon(icon_1b1e8caeb485185501056762f9a1f8c4);
+            
+    
+                marker_1637736768ed1ef338f6dfd8345b40a9.setIcon(icon_e2a3830c427cf73f26fa939b7acd0579);
+            
+    
+                marker_d99d88d82068dddc6ece76b7973c7a0b.setIcon(icon_e4ca2e96767b89344524e024104076f9);
+            
+    
+                marker_092bee1b2abb89bd3de34375f6e7b88c.setIcon(icon_109d99884ef6ed1c5946298004a0d33b);
+            
+    
+                marker_a2c7f4bbb6df0cb65c75eba222b13d2f.setIcon(icon_9f2afd904eaf369eeb7bf94c42d2a6fa);
+            
+    
+            var marker_47ee940fe91f7c0cef20f74ec7f02716 = L.marker(
+                [53.91159402632181, 27.414365972905596],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_ac137518bb4a9d36a0d8432ebd663f02 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6909b119e8c75a19062a1794b594f603 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07ef8f0cb556683e169437fa7b95fefd = $(`<div id="html_07ef8f0cb556683e169437fa7b95fefd" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_6909b119e8c75a19062a1794b594f603.setContent(html_07ef8f0cb556683e169437fa7b95fefd);
+            
+        
+
+        marker_47ee940fe91f7c0cef20f74ec7f02716.bindPopup(popup_6909b119e8c75a19062a1794b594f603)
+        ;
+
+        
+    
+    
+            marker_47ee940fe91f7c0cef20f74ec7f02716.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_47ee940fe91f7c0cef20f74ec7f02716.setIcon(icon_ac137518bb4a9d36a0d8432ebd663f02);
+            
+    
+            tile_layer_08a76dde197c73d7713c46991bfdd6fb.addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+                marker_e2aadd3bd968d9c9affd376dbf005599.setIcon(icon_fb45dd2988b2e9a0e4222f6a806eb60c);
+            
+    
+                marker_e35c59c0be514b1900382f50c7e39b92.setIcon(icon_47b3ab678f147ab051a7ab676cf3ce72);
+            
+    
+                marker_8044024e5b180ef363e9ccf96769c38b.setIcon(icon_31338c2f58da66e666fa789d40ab2378);
+            
+    
+                marker_6d44f15ab3e41778908f61d837ec15f3.setIcon(icon_289a5474bc4213173ed645939cb4b068);
+            
+    
+                marker_3d97fd51a825c223355da1dc456d1d39.setIcon(icon_053c963a5db46f975398ae777376484d);
+            
+    
+                marker_d30dd3d9650050c665b853f51cec4f9d.setIcon(icon_16a8acd2cf930d08dfe2f695f0006c54);
+            
+    
+                marker_c3e1baad29547e3439bdfce08cd16fee.setIcon(icon_a59a40bfc949b078c783e337f3b6227d);
+            
+    
+                marker_8c30a59fdb085408308bbe3552f837f6.setIcon(icon_92277ce1d674ebe7276a20c71a983548);
+            
+    
+                marker_e81b220eda22ecc2c1b62d03d3d0b97e.setIcon(icon_1b1e8caeb485185501056762f9a1f8c4);
+            
+    
+                marker_1637736768ed1ef338f6dfd8345b40a9.setIcon(icon_e2a3830c427cf73f26fa939b7acd0579);
+            
+    
+                marker_d99d88d82068dddc6ece76b7973c7a0b.setIcon(icon_e4ca2e96767b89344524e024104076f9);
+            
+    
+                marker_092bee1b2abb89bd3de34375f6e7b88c.setIcon(icon_109d99884ef6ed1c5946298004a0d33b);
+            
+    
+                marker_a2c7f4bbb6df0cb65c75eba222b13d2f.setIcon(icon_9f2afd904eaf369eeb7bf94c42d2a6fa);
+            
+    
+                marker_47ee940fe91f7c0cef20f74ec7f02716.setIcon(icon_ac137518bb4a9d36a0d8432ebd663f02);
+            
+    
+            var marker_89048449a0a6cfbf9d70502d1daad1e3 = L.marker(
+                [53.89846634855342, 28.021905617816614],
+                {
+}
+            ).addTo(map_5a77a192f1d77ca1d8d36c23db66bf6a);
+        
+    
+            var icon_38dc24bd7470e5ad69924f5c02b73ca9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "cloud",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5bff9f667197b6d090dc7ac715fa51a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff691b4c1d25fc613020ecd67109b23c = $(`<div id="html_ff691b4c1d25fc613020ecd67109b23c" style="width: 100.0%; height: 100.0%;">Mt. Hood Meadows</div>`)[0];
+                popup_5bff9f667197b6d090dc7ac715fa51a0.setContent(html_ff691b4c1d25fc613020ecd67109b23c);
+            
+        
+
+        marker_89048449a0a6cfbf9d70502d1daad1e3.bindPopup(popup_5bff9f667197b6d090dc7ac715fa51a0)
+        ;
+
+        
+    
+    
+            marker_89048449a0a6cfbf9d70502d1daad1e3.bindTooltip(
+                `<div>
+                     Click me!
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_89048449a0a6cfbf9d70502d1daad1e3.setIcon(icon_38dc24bd7470e5ad69924f5c02b73ca9);
+            
+</script>
+</html>
